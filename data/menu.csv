@@ -1,0 +1,16 @@
+id,name,price,vegetarian,spicy,allergens
+1,Beef Noodle Soup,180,0,1,beef;gluten
+2,Tomato Veggie Pasta,180,1,1,gluten
+3,Kung Pao Chicken,200,0,3,peanut;soy
+4,Veggie Dumplings,120,1,0,gluten
+5,Pork Chop Rice,170,0,0,pork;soy
+6,Bubble Milk Tea,70,1,0,milk
+7,Green Tea,50,1,0,
+8,Fried Tofu,90,1,1,soy
+9,Spicy Beef Soup,210,0,3,beef;gluten
+10,Mapo Tofu,150,0,2,soy;gluten
+11,Steamed Veggie Bun,60,1,0,gluten
+12,Mango Smoothie,90,1,0,milk
+13,Peanut Butter Toast,80,1,0,peanut;gluten
+14,Tom Yum Soup,220,0,3,shrimp
+15,Vegetable Fried Rice,140,1,0,soy
